@@ -8,7 +8,7 @@ Compiled builds of the voice helper for the Jarvis app. The helper hears "Jarvis
 | `jarvis-listener-macos-arm64` | Macs with Apple silicon |
 | `jarvis-listener-macos-x64` | Intel Macs |
 
-Each version has its own tag (`v2.0.0`, …). Tags never move.
+Jarvis pins each download to the commit that holds that version, so a file it was published with never changes underneath it. New versions are added on top.
 
 The helper's source code isn't published here. The programs include open-source components, mainly:
 
